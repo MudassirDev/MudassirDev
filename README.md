@@ -4,7 +4,6 @@
 - **Current favorite language**: Go
 - **Most experienced with**: JavaScript
 - Learned React at my previous Job.
-- Currently learning Backend Development.
 - Ricing linux when I am not writing code.
 
 ### Language Stats
