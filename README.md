@@ -33,4 +33,4 @@ The pinned repos below are the best place to see how I write things.
 
 ## Say hi
 
-[Email](mailto:mudassir@mudassirbilal.com) · [Website](https://mudassirbilal.com) · [LinkedIn](www.linkedin.com/in/themudassirbilal)
+[Email](mailto:mudassir@mudassirbilal.com) · [Website](https://mudassirbilal.com) · [LinkedIn](https://linkedin.com/in/themudassirbilal)
