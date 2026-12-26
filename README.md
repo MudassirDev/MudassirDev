@@ -27,9 +27,6 @@ A client was paying for an expensive Shopify product-builder app, so I replaced 
 
 It was slow at first (about 15s per order) because of how many metafields there were. I fixed it by adding an admin dashboard that pre-aggregates each product's data when you sync it by ID, so nothing heavy happens in real time. Orders now take about 1s.
 
-## Code
-
-The pinned repos below are the best place to see how I write things.
 
 ## Say hi
 
